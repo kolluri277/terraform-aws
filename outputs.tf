@@ -22,10 +22,10 @@ output "preprod_public_ip" {
   value = module.preprod_server.public_ip
 }
 
-output "prod_instance_id" {
-  value = module.prod_server.instance_id
+output "Prod_instance_id" {
+  value = module.Prod_server.instance_id
 }
 
-output "prod_public_ip" {
-  value = module.prod_server.public_ip
+output "Prod_public_ip" {
+  value = module.Prod_server.public_ip
 }
