@@ -1,4 +1,3 @@
-
 resource "aws_security_group" "web_sg" {
   name        = "${var.instance_name}-sg"
   description = "Security group for EC2 web server"
@@ -27,7 +26,7 @@ resource "aws_security_group" "web_sg" {
     cidr_blocks = ["0.0.0.0/0"]
   }
 
- egress {
+  egress {
     description = "Allow all outbound traffic"
     from_port   = 0
     to_port     = 0
