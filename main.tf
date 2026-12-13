@@ -33,3 +33,11 @@ module "Prod_server" {
   instance_type = "t3.small"
   instance_name = "Prod-Server"
 }
+
+module "mohan_server" {
+  source = "./modules/ec2"
+
+  ami_id        = var.ami_id
+  instance_type = "t3.small"
+  instance_name = "mohan-Server"
+}
