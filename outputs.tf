@@ -29,3 +29,11 @@ output "Prod_instance_id" {
 output "Prod_public_ip" {
   value = module.Prod_server.public_ip
 }
+
+output "mohan_instance_id" {
+  value = module.mohan_server.instance_id
+}
+
+output "mohan_public_ip" {
+  value = module.mohan_server.public_ip
+}
