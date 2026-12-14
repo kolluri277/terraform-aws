@@ -21,3 +21,11 @@ output "preprod_instance_id" {
 output "preprod_public_ip" {
   value = module.preprod_server.public_ip
 }
+
+output "Prod_instance_id" {
+  value = module.Prod_server.instance_id
+}
+
+output "Prod_public_ip" {
+  value = module.Prod_server.public_ip
+}
